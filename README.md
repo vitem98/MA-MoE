@@ -59,6 +59,10 @@ Pigeon scores are macro mAP (%) and AV-FFIA scores are accuracy (%). AV, A and V
 | w/o audio token selection | 80.49 | 31.81 | 80.42 | 92.93 | 82.79 | 90.14 |
 | Full MA-MoE | 85.12 | 32.67 | 83.17 | 94.29 | 85.21 | 92.93 |
 
+## MA-MoE model architecture
+
 ![MA-MoE architecture showing the overall framework, visual-guided audio token selection, and modality-adaptive mixture-of-experts module](fig.png)
+
+## Examples from the Pigeon dataset
 
 ![Pigeon recordings in daylight, nighttime color and nighttime infrared](overview.jpg)

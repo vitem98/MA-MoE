@@ -1,6 +1,6 @@
 # ICASSP 稿件与历史归档实现核对
 
-本文记录旧权重与论文的差异。论文版配置的使用方法见[中文说明](../README_zh.md)。
+本文记录旧权重与论文的差异。论文版配置的使用方法见[项目 README](../README.md)。
 
 核对版本为 *Modality-Adaptive Mixture-of-Experts for Robust Audio-Visual Recognition with Missing Modalities*。输入 PDF、权重、测试划分的 SHA-256，以及未取整的复评分数见[复评记录](checkpoint_reevaluation.json)。
 

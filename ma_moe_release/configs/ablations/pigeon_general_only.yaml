@@ -1,0 +1,5 @@
+_base_: ../pigeon.yaml
+experiment: pigeon_paper_general_only
+output_dir: runs/pigeon_general_only
+model:
+  moe_route: general_only

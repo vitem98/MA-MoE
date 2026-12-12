@@ -1,0 +1,14 @@
+_base_: ../pigeon.yaml
+experiment: pigeon_shared_ffn
+output_dir: runs/archive/pigeon_shared_ffn
+model:
+  moe_route: shared
+training:
+  router_balance_weight: 0.0
+  batch_size: 8
+  accumulation_steps: 4
+  eval_batch_size: 8
+  num_workers: 2
+  early_stopping: table3_ablation
+  normalize_partial_accumulation: false
+  epochs: 50

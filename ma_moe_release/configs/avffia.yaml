@@ -1,0 +1,7 @@
+_base_: base.yaml
+experiment: avffia_paper
+output_dir: runs/avffia
+data:
+  root: data/avffia
+training:
+  selection_metric: accuracy

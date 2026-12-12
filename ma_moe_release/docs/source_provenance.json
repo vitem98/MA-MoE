@@ -1,0 +1,11 @@
+{
+  "source": "Archived conference implementation, frozen before publication refactor",
+  "files": {
+    "ma_tmoe.py": "b78f4917bd4545193ffd6dd26fc2655417a3c66a564c25c470b61a7202e8d4ca",
+    "baselines/dataset.py": "2619c1d79ffe56eb2ecb79b10704d3285fdcc2bc57ad10a14c377e49e7d2c66b",
+    "baselines/official_fish_audio.py": "72d990528660f2c3e0d98380d88a0ea23d13c70eada08bce3cde2085841dfeb7",
+    "baselines/train_fish_acc.py": "505f96e87b5540f5cb2e4238ff18029363dc57feb0cadeb8a26988af30da49d1"
+  },
+  "note": "The paper architecture is implemented from the manuscript equations. The archive architecture preserves the historical parameter layout.",
+  "scope": "Historical source files for the archive implementation"
+}

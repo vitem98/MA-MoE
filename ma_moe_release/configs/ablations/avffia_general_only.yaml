@@ -1,0 +1,5 @@
+_base_: ../avffia.yaml
+experiment: avffia_paper_general_only
+output_dir: runs/avffia_general_only
+model:
+  moe_route: general_only

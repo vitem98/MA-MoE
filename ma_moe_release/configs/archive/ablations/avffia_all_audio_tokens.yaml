@@ -1,0 +1,8 @@
+_base_: ../avffia.yaml
+experiment: avffia_all_audio_tokens
+output_dir: runs/archive/avffia_all_audio_tokens
+model:
+  top_k: null
+training:
+  early_stopping: legacy_multi
+  evaluate_test_each_epoch: false

@@ -1,0 +1,10 @@
+# Conference protocol: the historical test split participates in selection.
+_base_: base.yaml
+experiment: pigeon_conference
+output_dir: runs/archive/pigeon
+data:
+  root: data/pigeon
+  val_split: test
+training:
+  early_stopping: legacy_multi
+  allow_test_selection: true

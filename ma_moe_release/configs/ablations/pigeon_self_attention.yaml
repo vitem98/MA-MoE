@@ -1,0 +1,5 @@
+_base_: ../pigeon.yaml
+experiment: pigeon_paper_self_attention
+output_dir: runs/pigeon_self_attention
+model:
+  fusion: selfattn

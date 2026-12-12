@@ -1,0 +1,182 @@
+[
+  {
+    "configuration": "Concat",
+    "dataset": "pigeon",
+    "metric": "mAP",
+    "epoch": 19,
+    "status": "verified_same_epoch",
+    "source_sha256": "95c7a628563d1686d18f9f68a11767864afc8613038f817aa6b080eba0acccf5",
+    "test_metrics": {
+      "av": 0.7950608723041324,
+      "audio": 0.3022695198214553,
+      "video": 0.8049427710519942
+    }
+  },
+  {
+    "configuration": "Concat",
+    "dataset": "fish",
+    "metric": "accuracy",
+    "epoch": 7,
+    "status": "verified_same_epoch",
+    "source_sha256": "3f65b508133d2e816490f11038aff2ab53f2022a298c0b5d8e6460600ee0ed6a",
+    "test_metrics": {
+      "av": 0.9203571428571429,
+      "audio": 0.7735714285714286,
+      "video": 0.9057142857142857
+    }
+  },
+  {
+    "configuration": "Self-attention",
+    "dataset": "pigeon",
+    "metric": "mAP",
+    "epoch": 26,
+    "status": "verified_same_epoch",
+    "source_sha256": "39cc87cc0e03f0a15cc1cddbc85cc274c3f48740310b824d6d0e282fc1e6251c",
+    "test_metrics": {
+      "av": 0.7889736423451721,
+      "audio": 0.30358857044637766,
+      "video": 0.7971973522720153
+    }
+  },
+  {
+    "configuration": "Self-attention",
+    "dataset": "fish",
+    "metric": "accuracy",
+    "epoch": 10,
+    "status": "verified_same_epoch",
+    "source_sha256": "1d7666c7dd76b4fe4bfd22c3fc0b39b95f5c50dd6f12d8ede0b47fb52d865e8f",
+    "test_metrics": {
+      "av": 0.9278571428571428,
+      "audio": 0.8075,
+      "video": 0.9185714285714286
+    }
+  },
+  {
+    "configuration": "Cross-attention",
+    "dataset": "pigeon",
+    "metric": "mAP",
+    "epoch": 22,
+    "status": "verified_same_epoch",
+    "source_sha256": "d93837b82fbf880ea88981064e22a56daaaad64ae8aacef2738083944ea87c2d",
+    "test_metrics": {
+      "av": 0.8231983052671321,
+      "audio": 0.3349273659436318,
+      "video": 0.8201623485314405
+    }
+  },
+  {
+    "configuration": "Cross-attention",
+    "dataset": "fish",
+    "metric": "accuracy",
+    "epoch": 12,
+    "status": "verified_same_epoch",
+    "source_sha256": "e511b66024fe39a796580921eeffbcb2bcff1c00f676bc22cb6b253b03d2e804",
+    "test_metrics": {
+      "av": 0.9285714285714286,
+      "audio": 0.7289285714285715,
+      "video": 0.9192857142857143
+    }
+  },
+  {
+    "configuration": "w/o modality experts",
+    "dataset": "pigeon",
+    "metric": "mAP",
+    "epoch": 25,
+    "status": "verified_same_epoch",
+    "source_sha256": "9561302b5a3d4d7939a2ad8f8e6344538bd4285020a682b626db81c48e6dd6e6",
+    "test_metrics": {
+      "av": 0.816172341882337,
+      "audio": 0.33632466692800195,
+      "video": 0.8149868951186231
+    }
+  },
+  {
+    "configuration": "w/o modality experts",
+    "dataset": "fish",
+    "metric": "accuracy",
+    "epoch": 22,
+    "status": "verified_same_epoch",
+    "source_sha256": "0141d787be05b7bea6d11a85db9f61bc3a0de03797a0ac9779514c94f5dccf8c",
+    "release_confirmed_percent": {"video": 91.43},
+    "test_metrics": {
+      "av": 0.9396428571428571,
+      "audio": 0.7864285714285715,
+      "video": 0.9342857142857143
+    }
+  },
+  {
+    "configuration": "w/o both expert groups",
+    "dataset": "pigeon",
+    "metric": "mAP",
+    "epoch": 16,
+    "status": "verified_same_epoch",
+    "source_sha256": "2e9deae42bc75cd56e50b145f3d50bd3d87dd597ab645715eb736bb23ec638f2",
+    "test_metrics": {
+      "av": 0.8033032905080767,
+      "audio": 0.3267744736767279,
+      "video": 0.8045483416312589
+    }
+  },
+  {
+    "configuration": "w/o both expert groups",
+    "dataset": "fish",
+    "metric": "accuracy",
+    "epoch": 10,
+    "status": "verified_same_epoch",
+    "source_sha256": "abc7c19d4b2545211d8ee41557c3bcfd2e3a0b33dc229c7738367cffc90a632d",
+    "test_metrics": {
+      "av": 0.9307142857142857,
+      "audio": 0.7625,
+      "video": 0.9196428571428571
+    }
+  },
+  {
+    "configuration": "w/o audio token selection",
+    "dataset": "pigeon",
+    "metric": "mAP",
+    "epoch": 17,
+    "status": "verified_same_epoch",
+    "source_sha256": "b4073419f7d87f8b23242d752210dbe937bc31c486f935ffa49d303ad8e17c94",
+    "test_metrics": {
+      "av": 0.8048846512625919,
+      "audio": 0.31811341332236687,
+      "video": 0.804168192438055
+    }
+  },
+  {
+    "configuration": "w/o audio token selection",
+    "dataset": "fish",
+    "metric": "accuracy",
+    "epoch": null,
+    "status": "unverified_independent_ablation",
+    "release_confirmed_percent": {"av": 92.93, "audio": 82.79, "video": 90.14},
+    "source_sha256": null,
+    "test_metrics": null
+  },
+  {
+    "configuration": "Full MA-MoE",
+    "dataset": "pigeon",
+    "metric": "mAP",
+    "epoch": 25,
+    "status": "verified_same_epoch",
+    "source_sha256": "e1ad692263a7efdcdeef259e37c5d06c712fe6349445bde42dda00db25ff7c07",
+    "test_metrics": {
+      "av": 0.8511828156566085,
+      "audio": 0.32666614005589184,
+      "video": 0.8316506269388433
+    }
+  },
+  {
+    "configuration": "Full MA-MoE",
+    "dataset": "fish",
+    "metric": "accuracy",
+    "epoch": 21,
+    "status": "verified_same_epoch",
+    "source_sha256": "dbca978bfb2d8473d45ccdc39f2c46f23d80a18453b685288bcd0cd81022bbe4",
+    "test_metrics": {
+      "av": 0.9428571428571428,
+      "audio": 0.8521428571428571,
+      "video": 0.9292857142857143
+    }
+  }
+]

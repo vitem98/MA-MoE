@@ -12,12 +12,6 @@ This PyTorch implementation uses one model for paired audio and video, audio alo
 
 ![MA-MoE architecture showing the overall framework, visual-guided audio token selection, and modality-adaptive mixture-of-experts module](fig.png)
 
-FastViT-T8 and MobileNetV2 encode video and audio, respectively. The model projects each encoder's features to 512 dimensions, applies a residual adapter and adds position embeddings. For paired inputs, it uses the mean visual token to select four of the 49 audio tokens by cosine similarity. A single available modality passes all its tokens directly to fusion.
-
-Each of two fusion blocks combines self-attention, a modality-specific expert and one probability-weighted general expert per token. The model averages the final tokens before classification. With expert hidden widths of 632 and a four-class head, this implementation has 21,906,074 parameters and uses 5.839G FLOPs per paired clip. [Architecture, equations and counting convention](docs/ARCHITECTURE.md)
-
-## Pigeon dataset
-
 ![Pigeon recordings in daylight, nighttime color and nighttime infrared](overview.jpg)
 
 ## Ablation results

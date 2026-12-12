@@ -1,5 +1,0 @@
-_base_: ../avffia.yaml
-experiment: avffia_paper_concat
-output_dir: runs/avffia_concat
-model:
-  fusion: concat

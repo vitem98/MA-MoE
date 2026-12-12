@@ -1,4 +1,0 @@
-# Use a separately prepared validation split; this is NOT the conference protocol.
-_base_: base.yaml
-experiment: pigeon_independent_validation
-output_dir: runs/archive/pigeon_validation

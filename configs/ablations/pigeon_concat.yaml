@@ -1,5 +1,0 @@
-_base_: ../pigeon.yaml
-experiment: pigeon_paper_concat
-output_dir: runs/pigeon_concat
-model:
-  fusion: concat

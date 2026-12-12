@@ -1,2 +1,0 @@
-behavior_a
-behavior_b

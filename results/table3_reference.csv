@@ -1,8 +1,0 @@
-Configuration,Pigeon AV,Pigeon only A,Pigeon only V,AV-FFIA AV,AV-FFIA only A,AV-FFIA only V
-Concat,79.51,30.23,80.49,92.04,77.36,90.57
-Self-attention,78.90,30.36,79.72,92.79,80.75,91.86
-Cross-attention,82.32,33.49,82.02,92.86,72.89,91.93
-w/o modality experts,81.62,33.63,81.50,93.96,78.64,91.43
-w/o both expert groups,80.33,32.68,80.45,93.07,76.25,91.96
-w/o audio token selection,80.49,31.81,80.42,92.93,82.79,90.14
-Full MA-MoE,85.12,32.67,83.17,94.29,85.21,92.93

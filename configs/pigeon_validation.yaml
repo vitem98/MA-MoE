@@ -1,4 +1,0 @@
-# Optional independent validation split supplied by the user.
-_base_: base.yaml
-experiment: pigeon_paper_validation
-output_dir: runs/pigeon_validation

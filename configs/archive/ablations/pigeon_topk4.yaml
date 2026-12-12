@@ -1,5 +1,0 @@
-_base_: ../pigeon.yaml
-experiment: pigeon_topk4
-output_dir: runs/archive/pigeon_topk4
-model:
-  top_k: 4

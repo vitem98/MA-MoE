@@ -1,5 +1,0 @@
-_base_: ../pigeon.yaml
-experiment: pigeon_paper_all_audio_tokens
-output_dir: runs/pigeon_all_audio_tokens
-model:
-  top_k: null

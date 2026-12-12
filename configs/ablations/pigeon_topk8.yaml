@@ -1,5 +1,0 @@
-_base_: ../pigeon.yaml
-experiment: pigeon_paper_topk8
-output_dir: runs/pigeon_topk8
-model:
-  top_k: 8

@@ -1,5 +1,0 @@
-_base_: ../pigeon.yaml
-experiment: pigeon_paper_shared_ffn
-output_dir: runs/pigeon_shared_ffn
-model:
-  moe_route: shared

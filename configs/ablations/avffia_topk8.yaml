@@ -1,5 +1,0 @@
-_base_: ../avffia.yaml
-experiment: avffia_paper_topk8
-output_dir: runs/avffia_topk8
-model:
-  top_k: 8

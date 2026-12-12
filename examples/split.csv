@@ -1,3 +1,0 @@
-clip_id,source_video,audio_path,behavior_a,behavior_b
-example_001,source_01,audio/example_001.wav,1,0
-example_002,source_02,audio/example_002.wav,0,1

@@ -1,8 +1,0 @@
-_base_: ../avffia.yaml
-experiment: avffia_topk8
-output_dir: runs/archive/avffia_topk8
-model:
-  top_k: 8
-training:
-  early_stopping: legacy_multi
-  evaluate_test_each_epoch: false

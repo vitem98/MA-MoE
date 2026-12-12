@@ -1,2 +1,0 @@
-# Shared defaults are packaged with ma_moe. Paths are relative to your working directory.
-_base_: ../ma_moe/defaults.yaml

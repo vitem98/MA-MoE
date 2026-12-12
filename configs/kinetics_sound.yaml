@@ -1,7 +1,0 @@
-_base_: base.yaml
-experiment: kinetics_sound_paper
-output_dir: runs/kinetics_sound
-data:
-  root: data/kinetics_sound
-training:
-  selection_metric: accuracy

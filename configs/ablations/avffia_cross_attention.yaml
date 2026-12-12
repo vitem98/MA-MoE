@@ -1,5 +1,0 @@
-_base_: ../avffia.yaml
-experiment: avffia_paper_cross_attention
-output_dir: runs/avffia_cross_attention
-model:
-  fusion: crossattn

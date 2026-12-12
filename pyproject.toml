@@ -12,8 +12,5 @@ dynamic = ["dependencies"]
 [tool.setuptools.dynamic]
 dependencies = {file = ["requirements.txt"]}
 
-[tool.setuptools.packages.find]
-include = ["ma_moe*"]
-
-[tool.setuptools.package-data]
-ma_moe = ["defaults.yaml"]
+[tool.setuptools]
+packages = ["ma_moe"]

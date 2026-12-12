@@ -1,5 +1,0 @@
-_base_: ../pigeon.yaml
-experiment: pigeon_paper_cross_attention
-output_dir: runs/pigeon_cross_attention
-model:
-  fusion: crossattn
